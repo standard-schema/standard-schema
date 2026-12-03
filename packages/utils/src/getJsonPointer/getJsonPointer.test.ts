@@ -39,6 +39,19 @@ describe("getJsonPointer", () => {
     ).toBeNull();
   });
 
+  test("should return null if path contains null item", () => {
+    expect(
+      getJsonPointer({
+        message: "Error message",
+        path: [
+          "foo",
+          // @ts-expect-error
+          null,
+        ],
+      }),
+    ).toBeNull();
+  });
+
   test("should return null if path contains key that is not string or number", () => {
     expect(
       getJsonPointer({
