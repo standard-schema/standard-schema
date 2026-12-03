@@ -11,7 +11,7 @@ export function getDotPath(issue: StandardSchemaV1.Issue): string | null {
   if (issue.path?.length) {
     let dotPath = "";
     for (const item of issue.path) {
-      const key = typeof item === "object" ? item.key : item;
+      const key = item !== null && typeof item === "object" ? item.key : item;
       if (typeof key === "string" || typeof key === "number") {
         if (dotPath) {
           dotPath += `.${key}`;

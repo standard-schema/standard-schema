@@ -2,6 +2,10 @@
 
 All notable changes to the library will be documented in this file.
 
+## vX.X.X (Month DD, YYYY)
+
+- Fix `getDotPath` function for a `null` item in the issue path
+
 ## v0.3.0 (November 27, 2024)
 
 - Update utils to new Standard Schema spec
