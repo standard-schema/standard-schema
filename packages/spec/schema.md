@@ -153,6 +153,7 @@ These are the libraries that have already implemented the Standard Schema interf
 | [Raptor (Validator)](https://raptorjs.com)                                         | v0.9.0+    | [PR](https://github.com/raptor-js/validator/releases/tag/0.9.0)                                            |
 | [Mongoose](https://github.com/Automattic/mongoose)                                 | v9.7.0+    | [PR](https://github.com/Automattic/mongoose/pull/16308)                                                    |
 | [snap-validate](https://github.com/aniru-dh21/snap-validate)                       | v0.4.4+    | [Commit](https://github.com/aniru-dh21/snap-validate/commit/de15fee955799e7b0aeb25d62710826d1643ceb7)      |
+| [is-kit](https://is-kit.dev/) (⚠️ via adapter)                                     | v1.17.0+   | [PR](https://github.com/necoz-oss/is-kit/pull/485)                                                         |
 
 ## What tools / frameworks accept spec-compliant schemas?
 
@@ -224,6 +225,8 @@ The following tools accept user-defined schemas conforming to the Standard Schem
 | [Zen Router](https://zenrouter.liveblocks.io)                                 | Opinionated HTTP router with typed path params, built-in body validation, and a clean model for authentication                        | [Docs](https://zenrouter.liveblocks.io)                                                               |
 | [Raptor](https://raptorjs.com)                                                | A lightweight middleware framework for Deno, Bun & Node.js                                                                            | [Docs](https://raptorjs.com/docs)                                                                     |
 | [OpenWorkflow](https://openworkflow.dev)                                      | A TypeScript framework for building durable, resumable workflows                                                                      | [Docs](https://openworkflow.dev/docs/standard-schema)                                                 |
+| [BareJS](https://xarhang.github.io/bareJS/)                                   | JIT-compiled TypeScript web framework for Bun, Node.js, Deno & Edge with sync/async fail-closed Standard Schema validation            | [Docs](https://xarhang.github.io/bareJS/docs.html#guide)                                              |
+| [Native Form](https://github.com/sunilsv26/native-form)                       | Zero-registration, native HTML-first form engine for modern web apps with built-in Standard Schema validation                         | [Repo](https://github.com/sunilsv26/native-form)                                                      |
 | [dynotable-orm](https://dynotable.com/orm)                                    | A type-safe DynamoDB ORM for TypeScript: models from any Standard Schema, with typed keys, updates, conditions and queries            | [Docs](https://dynotable.com/orm/schema-validation)                                                   |
 
 <!-- ## How can my schema library implement the spec?
