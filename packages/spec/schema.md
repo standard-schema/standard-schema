@@ -225,6 +225,7 @@ The following tools accept user-defined schemas conforming to the Standard Schem
 | [Zen Router](https://zenrouter.liveblocks.io)                                 | Opinionated HTTP router with typed path params, built-in body validation, and a clean model for authentication                        | [Docs](https://zenrouter.liveblocks.io)                                                               |
 | [Raptor](https://raptorjs.com)                                                | A lightweight middleware framework for Deno, Bun & Node.js                                                                            | [Docs](https://raptorjs.com/docs)                                                                     |
 | [OpenWorkflow](https://openworkflow.dev)                                      | A TypeScript framework for building durable, resumable workflows                                                                      | [Docs](https://openworkflow.dev/docs/standard-schema)                                                 |
+| [BareJS](https://xarhang.github.io/bareJS/)                                   | JIT-compiled TypeScript web framework for Bun, Node.js, Deno & Edge with sync/async fail-closed Standard Schema validation            | [Docs](https://xarhang.github.io/bareJS/docs.html#guide)                                              |
 
 <!-- ## How can my schema library implement the spec?
 
