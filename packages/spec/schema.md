@@ -227,6 +227,7 @@ The following tools accept user-defined schemas conforming to the Standard Schem
 | [OpenWorkflow](https://openworkflow.dev)                                      | A TypeScript framework for building durable, resumable workflows                                                                      | [Docs](https://openworkflow.dev/docs/standard-schema)                                                 |
 | [BareJS](https://xarhang.github.io/bareJS/)                                   | JIT-compiled TypeScript web framework for Bun, Node.js, Deno & Edge with sync/async fail-closed Standard Schema validation            | [Docs](https://xarhang.github.io/bareJS/docs.html#guide)                                              |
 | [Native Form](https://github.com/sunilsv26/native-form)                       | Zero-registration, native HTML-first form engine for modern web apps with built-in Standard Schema validation                         | [Repo](https://github.com/sunilsv26/native-form)                                                      |
+| [dynotable-orm](https://dynotable.com/orm)                                    | A type-safe DynamoDB ORM for TypeScript: models from any Standard Schema, with typed keys, updates, conditions and queries            | [Docs](https://dynotable.com/orm/schema-validation)                                                   |
 
 <!-- ## How can my schema library implement the spec?
 
