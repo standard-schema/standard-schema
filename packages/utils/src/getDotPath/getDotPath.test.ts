@@ -98,4 +98,19 @@ describe("getDotPath", () => {
       }),
     ).toBe("nested.0.dot.0.path");
   });
+
+  test("should keep the separator after an empty string key", () => {
+    expect(
+      getDotPath({ message: "Error message", path: ["", "a"] }),
+    ).toBe(".a");
+    expect(
+      getDotPath({
+        message: "Error message",
+        path: [{ key: "" }, { key: "b" }],
+      }),
+    ).toBe(".b");
+    expect(
+      getDotPath({ message: "Error message", path: ["a", "", "b"] }),
+    ).toBe("a..b");
+  });
 });
