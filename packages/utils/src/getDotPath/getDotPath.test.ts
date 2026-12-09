@@ -100,17 +100,17 @@ describe("getDotPath", () => {
   });
 
   test("should keep the separator after an empty string key", () => {
-    expect(
-      getDotPath({ message: "Error message", path: ["", "a"] }),
-    ).toBe(".a");
+    expect(getDotPath({ message: "Error message", path: ["", "a"] })).toBe(
+      ".a",
+    );
     expect(
       getDotPath({
         message: "Error message",
         path: [{ key: "" }, { key: "b" }],
       }),
     ).toBe(".b");
-    expect(
-      getDotPath({ message: "Error message", path: ["a", "", "b"] }),
-    ).toBe("a..b");
+    expect(getDotPath({ message: "Error message", path: ["a", "", "b"] })).toBe(
+      "a..b",
+    );
   });
 });
