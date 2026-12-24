@@ -153,7 +153,7 @@ These are the libraries that have already implemented the Standard Schema interf
 | [Raptor (Validator)](https://raptorjs.com)                                         | v0.9.0+    | [PR](https://github.com/raptor-js/validator/releases/tag/0.9.0)                                            |
 | [Mongoose](https://github.com/Automattic/mongoose)                                 | v9.7.0+    | [PR](https://github.com/Automattic/mongoose/pull/16308)                                                    |
 | [snap-validate](https://github.com/aniru-dh21/snap-validate)                       | v0.4.4+    | [Commit](https://github.com/aniru-dh21/snap-validate/commit/de15fee955799e7b0aeb25d62710826d1643ceb7)      |
-| [is-kit](https://is-kit.dev/) (⚠️ via adapter)                                     | v1.17.0+   | [PR](https://github.com/necoz-oss/is-kit/pull/485)                                                         |
+| [is-kit](https://is-kit.dev/) (⚠️ via adapter)                                     | v1.17.0+   | [PR](https://github.com/necoz-oss/is-kit/pull/485)                      | [@kken94/class-validator](https://github.com/kKen94/class-validator) (⚠️ via adapter) | v1.0.0+    | [Commit](https://github.com/kKen94/class-validator/commit/c802bcadd03335425729289ec19d258cf622c5df)        |
 
 ## What tools / frameworks accept spec-compliant schemas?
 
